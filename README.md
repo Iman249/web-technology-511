@@ -63,6 +63,23 @@ Through this project, I gained practical experience in:
 | Project Type | University Assignment |
 | Technologies | HTML, CSS, JavaScript |
 
+## Screenshots
+Below are previews of the Richfield Student Connect application.
+
+### Home Page
+![Home Page](screenshots/homepage.png)
+
+### About Us
+![About Us](screenshots/about.png)
+
+### Student Registration
+![Student Registration](screenshots/signup.png)
+
+### Student Profile
+![Student Profile](screenshots/profile.png)
+
+### Social Feed
+![Social Feed](screenshots/feed.png)
 -------
 
 **Author:** Iman Omar
