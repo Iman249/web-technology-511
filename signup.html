@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/nav.js" defer></script>
+</head>
+
+<body>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="profile.html">Profile</a>
+</nav>
+
+<div class="form-container">
+    <h2>Richfield Connect - Sign Up</h2>
+
+    <form id="signupForm">
+        <input type="text" id="name" placeholder="Full Name">
+        <span class="error" id="nameError"></span>
+
+        <input type="text" id="studentNumber" placeholder="Student Number">
+        <span class="error" id="studentError"></span>
+
+        <input type="email" id="email" placeholder="Enter your email address">
+        <small id="emailError" style="color: red; display: none;"></small>
+    
+        <select id="campus">
+            <option value="">Select A Campus</option>
+            <option>Bryanston Campus</option>
+            <option>Newtown Campus</option>
+            <option>Centurion Campus</option>
+            <option>Pretoria Campus</option>
+            <option>Umhlanga Campus</option>
+            <option>Musgrave Campus</option>
+            <option>Cape Town Campus</option>
+            <option>Polokwane Campus</option>
+            <option>Distance Learning</option>
+        </select>
+        <span class="error" id="campusError"></span>
+
+        <input type="password" id="password" placeholder="Password">
+        <span class="error" id="passwordError"></span>
+        
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        <span class="error" id="confirmError"></span>
+
+        <textarea id="bio" placeholder="Short Bio"></textarea>
+
+        <input type="text" id="interests" placeholder="Interests (seperated by comma)">
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<h3>Live Profile Preview</h3>
+<h4 id="previewName">Your Name</h4>
+<p id="previewBio">Your bio will appear here</p>
+<div id="previewInterests"></div>
+
+<script src="js/nav.js"></script>
+<script src="js/validation.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+body {
+    font-family: Arial;
+    background-color: #e6f0ff;
+    margin: 0;
+}
+
+nav {
+    background-color: #003366;
+    color: white;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color:red;
+}
+
+.logo {
+    float: right;
+    width:100px;
+}
+
+.center {
+    text-align: center;
+}
+
+.main-img {
+    display: block;
+    margin: auto;
+    max-width: 90%;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: 20px auto;
+}
+
+.post {
+    background: white;
+    margin: 10px;
+    padding: 10px;
+}
+
+.liked {
+    background-color: red;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    nav li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .logo {
+        float: none;
+        display: block;
+        margin: auto;
+    }
+}
+
+.form-container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+.input-error {
+    border: 2px solid red !important;
+}
+
+.input-success {
+    border: 2px solid green !important;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+}
+
+.form-container {
+    width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0,1);
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+.input-error {
+    border: 2px solid red;
+}
+
+.input-success {
+    border: 2px solid green;
+}
